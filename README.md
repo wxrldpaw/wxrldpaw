@@ -16,4 +16,4 @@ running [zenpaw labs](https://github.com/zenpaw-labs/).
 
 ## contact me
 - [instagram](https://instagram.com/wxrldpaw)
-- [email](mailto:wxrldpaw@protonmail.com)
+- [email](mailto:me@wxrldpaw.dev)
