@@ -4,7 +4,7 @@
 welcome. i'm mykhailo.<br>
 developer and student.<br>
 studying at [nure](https://nure.ua/).<br>
-running [zenpaw labs](https://github.com/zenpaw-labs/).
+running [zenpaw labs](https://github.com/zenpaw-labs/).<br>
 more at [wxrldpaw.dev](https://wxrldpaw.dev).
 
 ## projects
